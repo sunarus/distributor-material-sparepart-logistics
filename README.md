@@ -4,6 +4,8 @@ Sistem logistik untuk distributor material bangunan dan sparepart — katalog
 produk, supplier, pelanggan, stok multi-gudang, order penjualan, surat jalan,
 retur, piutang, dan laporan. Python stdlib + SQLite, tanpa dependensi.
 
+> Bagian dari **[DMI-Core](https://github.com/sunarus/DMI-Core)** — hub untuk semua repositori DMI.
+
 ## Features
 
 - **Katalog produk**: material (semen, besi, pipa, cat, triplek, kabel) dan
